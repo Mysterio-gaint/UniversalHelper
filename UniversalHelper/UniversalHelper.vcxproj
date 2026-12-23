@@ -139,11 +139,13 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="calc.cpp" />
     <ClCompile Include="main.cpp" />
  feature/numbers
     <ClCompile Include="numbers.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="calc.h" />
     <ClInclude Include="numbers.h" />
     <ClCompile Include="strings.cpp" />
   </ItemGroup>

@@ -25,12 +25,18 @@ feature/numbers
  main
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="calc.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
  feature/numbers
     <ClInclude Include="numbers.h">
     <ClInclude Include="strings.h">
  main
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="calc.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
