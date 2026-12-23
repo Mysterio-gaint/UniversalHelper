@@ -3,9 +3,9 @@
 
 using namespace std;
 
-//#include "calc.h"
-//#include "strings.h"
-//#include "numbers.h"
+#include "calc.h"
+#include "strings.h"
+#include "numbers.h"
 
 int main() {
     SetConsoleCP(1251);
@@ -23,9 +23,9 @@ int main() {
         cin >> choice;
 
         switch (choice) {
-        case 1: /*runCalculator();*/ break;
-        case 2: /*runStringHelper();*/ break;
-        case 3: /*runNumberHelper();*/ break;
+        case 1: runCalculator(); break;
+        case 2: runStringHelper(); break;
+        case 3: runNumberHelper(); break;
         case 4: cout << "Выход из программы" << endl; break;
         default: cout << "Неверный выбор" << endl; break;
         }

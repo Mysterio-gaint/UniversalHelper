@@ -141,7 +141,6 @@
   <ItemGroup>
     <ClCompile Include="calc.cpp" />
     <ClCompile Include="main.cpp" />
- feature/numbers
     <ClCompile Include="numbers.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -151,7 +150,6 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="strings.h" />
- main
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
