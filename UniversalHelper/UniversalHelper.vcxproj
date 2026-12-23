@@ -140,10 +140,16 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+ feature/numbers
+    <ClCompile Include="numbers.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="numbers.h" />
     <ClCompile Include="strings.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="strings.h" />
+ main
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
