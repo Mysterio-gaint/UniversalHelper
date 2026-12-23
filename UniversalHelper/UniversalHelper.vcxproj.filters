@@ -18,12 +18,19 @@
     <ClCompile Include="main.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+feature/numbers
     <ClCompile Include="numbers.cpp">
+
+    <ClCompile Include="strings.cpp">
+ main
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+ feature/numbers
     <ClInclude Include="numbers.h">
+    <ClInclude Include="strings.h">
+ main
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
